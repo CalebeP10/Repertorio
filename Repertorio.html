@@ -6,48 +6,106 @@
     <title>Dimebag Darrell Lance Abbott</title>
 </head>
 <style>
-    body {
-        font-family: Arial, sans-serif;
-        background-color: #f4f4f4;
-        margin: 0;
-        padding: 0;
-    }
-    header {
-        background-color: #333;
-        color: #fff;
-        padding: 20px;
-        text-align: center;
-    }
-    h1 {
-        margin: 0;
-    }
+.inicio {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+}
+.imagem {
+    background-color: #1f1e1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imagem img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+}
+.menu {
+    background-color: #1e1e1f;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu a {
+    color: #4576ae;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #004574;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    transform: font-scale 0.3s ease;
+}
+a {
+    color: #fff;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+}
+h2, h3, h4 {
+    color: #0528b6;
+}
+p{
+    color: #fff;
+}
+h1 {
+    color: #003c95;
+}
+header {
+    background-color: #1f1e1e;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
 </style>
 <body>
     <header>
         <h1>"Dimebag" Darrell Lance Abbott</h1>
+        <nav class="menu">
+            <a href="#Biografia">Biografia</a> |
+            <a href="#Juventude">Juventude</a> |
+            <a href="#Carreira">Carreira</a> |
+            <a href="#Discografia">Discografia</a>|
+            <a href="#equipamentos">Equipamentos</a>
+        </nav>
+        <nav class="imagem"><img src="https://imgs.search.brave.com/edoLq3UvUe95kDpZrwnwWEZq36UHQejsTRF15pnBa1I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTg1/MDkyOTAxL3B0L2Zv/dG8vcGFudGVyYS1n/dWl0YXJpc3QtZGlt/ZWJhZy1kYXJyZWxs/LWxpdmUtYXQtY2Fz/dGxlLWRvbmluZ3Rv/bi1tb25zdGVycy1v/Zi1yb2NrLXVuaXRl/ZC1raW5nZG9tLTE5/OTQuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPXNVNUUwNGJq/MnctR05kdDZoTTN1/X2l3ZjByUTNsZHZS/Unh3NVVuNm4yNDA9"></nav>
     </header>
     <section>
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dimebag_Darrell_with_Pantera.jpg/250px-Dimebag_Darrell_with_Pantera.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail">
-    </section>
-    <section>
-        <h2>Biografia</h2>
+        <h2 id="Biografia">Biografia</h2>
         <p>"Dimebag" Darrell Lance Abbott (Dallas, 20 de agosto de 1966 – Columbus, 8 de dezembro de 2004), foi um guitarrista e compositor estadunidense conhecido por tocar nas bandas Pantera e Damageplan, além de sua carreira solo. Suas principais influências incluíam guitarristas como Eddie Van Halen, Ace Frehley, Randy Rhoads e outros.<br>
         <br>
         Abbott foi assassinado em 8 de dezembro de 2004 em Columbus, Ohio, em uma apresentação com o Damageplan. A sua morte foi causada por Nathan Gale, que invadiu o palco em que ele estava tocando e o baleou.</p>
         <hr>
-        <h3>Juventude</h3>
+        <h3 id="Juventude">Juventude</h3>
         <p>Dimebag nasceu em Dallas, no Estado norte-americano do Texas, filho de Jerry Abbott, compositor de música country.[1] Seu pai era dono de um estúdio de gravação na cidade de Pantego, Texas, onde Darrell viu a performance de muitos guitarristas de blues, inspirando-o mais tarde a aprender a tocar o instrumento. Logo, Abbott começou a participar de competições estaduais de guitarra e com 16 anos foi proibido de participar porque ganhava muitas vezes.</p>
         <hr>
-        <h3>Carreira</h3>
+        <h3 id="Carreira">Carreira</h3>
         <p>Em 1981, Dimebag Darrell fundou o Pantera ao lado de seu irmão, Vinnie Paul. Inicialmente voltada ao glam metal, a banda conquistou reconhecimento mundial na década de 1990 com álbuns como Cowboys from Hell (1990) e Vulgar Display of Power (1992), popularizando o groove metal.
 
         Dimebag destacou-se por seus riffs agressivos, solos complexos e técnicas inovadoras. Após o fim do Pantera, em 2003, fundou o Damageplan, que lançou o álbum New Found Power em 2004, mesmo ano de sua morte. Seu legado permanece influenciando gerações de guitarristas.</p>
         <hr>
-        <h3>Discografia</h3>
-        Ao longo de sua carreira, Dimebag Darrell participou de diversos projetos musicais, tanto como integrante de bandas quanto como guitarrista convidado. Algumas de suas gravações foram lançadas após sua morte.<br>
+        <h3 id="Discografia">Discografia</h3>
+        <p>Ao longo de sua carreira, Dimebag Darrell participou de diversos projetos musicais, tanto como integrante de bandas quanto como guitarrista convidado. Algumas de suas gravações foram lançadas após sua morte.<br></p>
         <br>
         <h4>Pantera</h4>
-        Ano     Álbum<br>
+        <p>Ano     Álbum<br>
         1983	Metal Magic<br>
         1984	Projects in the Jungle<br>
         1985	I Am the Night<br>
@@ -58,28 +116,28 @@
         1996	The Great Southern Trendkill<br>
         1997	Official Live: 101 Proof (ao vivo)<br>
         2000	Reinventing the Steel<br>
-        2003	The Best of Pantera (coletânea)<br>
+        2003	The Best of Pantera (coletânea)<br></p>
         <br>
         <br>
         <h4>Damageplan</h4>
-        Ano	Álbum<br>
-        2004	New Found Power<br>
+        <p>Ano	Álbum<br>
+        2004	New Found Power<br></p>
 <br>
         <h4>Rebel Meets Rebel</h4>
-        Ano	Álbum<br>
-        2006	Rebel Meets Rebel (póstumo)<br>
+        <p>Ano	Álbum<br>
+        2006	Rebel Meets Rebel (póstumo)<br></p>
 <br>
         <h4>Carreira solo</h4>
-        Ano	Lançamento<br>
+        <p>Ano	Lançamento<br>
         1996	Caged in a Rage<br>
         2010	Dime's Blackout Society<br>
         2012	Twisted<br>
         2014	Whiskey Road<br>
-        2017	The Hitz (EP)<br>
+        2017	The Hitz (EP)<br></p>
 <br>
 <br>
         <h4>Participações em outros artistas e projetos</h4>
-        Ano	Artista ou projeto	Álbum ou lançamento<br>
+        <p>Ano	Artista ou projeto	Álbum ou lançamento<br>
         1995	Anthrax	Stomp 442<br>
         1996	Pumpjack	Harvest<br>
         1996	Tributo a Ace Frehley	Spacewalk<br>
@@ -96,13 +154,70 @@
         2005	Nickelback	All the Right Reasons<br>
         2005	Scum Scunge	Just a Taste<br>
         2010	Pumpjack	Undercooked and Unreleased<br>
-        2016	Hellyeah	Unden!able<br>
+        2016	Hellyeah	Unden!able<br></p>
 <br>
 <br>
         <h4>Projetos paralelos e audiovisuais</h4>
-        Dimebag também integrou a banda Gasoline, um projeto <br>paralelo criado com seu irmão. Além disso, recebeu<br> dois lançamentos audiovisuais póstumos:<br>
+        <p>Dimebag também integrou a banda Gasoline, um projeto <br>paralelo criado com seu irmão. Além disso, recebeu<br> dois lançamentos audiovisuais póstumos:<br>
         - 2006: DimeVision Vol. 1: That's the Fun I Have.<br>
-        - 2017: DimeVision Vol. 2: Roll with It or Get Rolled Over.<br>
+        - 2017: DimeVision Vol. 2: Roll with It or Get Rolled Over.<br></p>
+        <hr>
+        <h2 id="equipamentos">Equipamentos</h2>
+        <h3>Guitarras</h3>
+        <p>O Dimebag teve diversas guitarras ao longo de sua vida, porém as mais conhecidas são as seguintes:<br></p>
+        <h4>1981 Dean ML "Dean from hell"</h4>
+        <img src="https://imgs.search.brave.com/HNr_-JC83RC3Uz5x0wWQd3aOM9opBwCCdIw7xvkD2Iw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODEtRGVhbi1N/TC1EZWFuLWZyb20t/SGVsbC5qcGc" alt="Dean from hell">
+        <h4>Washburn Dime 3 "The Great Southern Trendkillers"</h4>
+        <img src="https://imgs.search.brave.com/bP1YMtX59GR-FtAykCcPSjYxvipHVfrnnjdbPbCXTbA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLVRo/ZS1HcmVhdC1Tb3V0/aGVybi1UcmVuZGtp/bGxlcnMtMTg4eDMw/MC5qcGc" alt="Washburn Dime 3">
+        <h4>1980s Dean ML Standard (Sunburst)</h4>
+        <img src="https://imgs.search.brave.com/MJ__DJ_DS0K1CGHTc-_tlewVZ1PpUEdCRzUc6T4hrow/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LWZpcnN0LTE5ODBz/LURlYW4tTUwtU3Rh/bmRhcmQtU3VuYnVy/c3QuanBn" alt="Dean ML Standard Sunburst">
+        <h4>Washburn Dime 3 "Dime Slime"</h4>
+        <img src="https://imgs.search.brave.com/V2ClvfrBvlUDdXFcIHoo9AkE_D-JYJe0n3T-DXLeXVY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtMy1EaW1lLVNs/aW1lLTE4OHgzMDAu/anBn" alt="Washburn Dime 3 Dime Slime">
+        <h4>Washburn Dime 3 "Southern Cross"</h4>
+        <img src="https://imgs.search.brave.com/AoGe1w8wbLq4SMEpOuMqE6okYRqfV9pAGHqSlbg7mOs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtMy1Tb3V0aGVy/bi1Dcm9zcy5qcGc" alt="Washburn Dime 3 Southern Cross">
+        <h4>Washburn Dime 3 Prototype</h4>
+        <img src="https://imgs.search.brave.com/_i5K8sEmvp-BF-KqCSmHd09DWDmRpvVB6niibfBLGgg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFncy1Qcm90b3R5/cGUtV2FzaGJ1cm4t/Z3VpdGFyLmpwZw" alt="Washburn Dime 3 Prototype">
+        <h4>Washburn Dime 3 "Trendkill"</h4>
+        <img src="https://imgs.search.brave.com/WiQWUcOXWJqHP6q1DG1XyO94Z8Q0i1n8JPw52bI2axQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtRDMtVHJlbmRr/aWxsLUNhbW8uanBn" alt="Washburn Dime 3 Trendkill">
+        <h4>Washburn Dime 3 "Snakeskin"</h4>
+        <img src="https://imgs.search.brave.com/CdCef5CncwVVhEddyuef7gAK3Ev3bMiAaSn505kG4Ko/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LXNuYWtlLXNraW4t/V2FzaGJ1cm4tRGlt/ZS0zLWd1aXRhci0x/ODh4MzAwLmpwZw" alt="Washburn Dime 3 Snakeskin">
+        <h4>1979 Dean ML "Far Beyond Driven"</h4>
+        <img src="https://imgs.search.brave.com/gF96Yp39R75jqbF-T0ZsrPd_2KM7GIOOJKJv9rZ40MQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODBzLURlYW4t/TUwtRmFyLUJleW9u/ZC1Ecml2ZW4uanBn" alt="Dean ML Far Beyond Driven">
+        <h4>1980s Dean ML (White)</h4>
+        <img src="https://imgs.search.brave.com/QbX5XnqcYxEgw25tKZ8k0RwnAShYvMgESEuKNk3mebg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODBzLURlYW4t/TUwtV2hpdGUucG5n" alt="Dean ML White">
+        <h4>Dean Razorback</h4>
+        <img src="https://imgs.search.brave.com/0RQQPxOj-OB3fAoQ9u2IFBc4uh_Ed5yPgsB5U7u97H0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LURlYW4tUmF6ZXJi/YWNrLmpwZw" alt="Dean Razorback">
+        <h3>Amplificadores e gabinetes</h3>
+        <p>O Dime usava cabeçotes high gain transitorizados da Randall e gabinetes 4x12 da Krank</p>
+        <h4>Randall RG100ES</h4>
+        <img src="https://imgs.search.brave.com/F08fuZKDXmV8NMaAzQiX94XHS6diB_TxNuNd6-m3dEw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMi9EaW1l/YmFnLURhcnJlbGxz/LVJhbmRhbGwtUkcx/MDBFUy5qcGc" alt="Randall RG100ES">
+        <h4>Randall Century 200</h4>
+        <img src="https://imgs.search.brave.com/c1d97cMoolBQlX-9uYpBejmoNwr62ifD1vy2CWkcjb8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ydmIt/aW1nLnJldmVyYi5j/b20vaS9zLS1SZEtl/cTl5ay0tL3F1YWxp/dHk9bWVkaXVtLWxv/dyxoZWlnaHQ9ODAw/LHdpZHRoPTgwMCxm/aXQ9Y29udGFpbi9m/NWhqZGFybGM3bWV4/ZHNiY3J5di5qcGc" alt="Randall Century 200">
+        <h4>Krank revolution 4x12</h4>
+        <img src="https://imgs.search.brave.com/aV-plxIdhKuw72EkIuqtRLEj4c61TvXQPB6aQQzVxg8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ydmIt/aW1nLnJldmVyYi5j/b20vaS9zLS1LYzRO/SU00VC0tL3F1YWxp/dHk9bWVkaXVtLWxv/dyxoZWlnaHQ9NDAw/LHdpZHRoPTQwMCxm/aXQ9Y292ZXIsZ3Jh/dml0eT1ib3R0b20v/djhvem05OHVqenNz/bTc4dmlxeXkuanBn" alt="Krank revolution 4x12">
+        <h3>Pedais</h3>
+        <p>O Dime não utilizava muitos pedais, preferindo um setup mais simples, porém os que ele utilizava eram os seguintes:</p>
+        <h4>Digitech Whammy</h4>
+        <img src="https://imgs.search.brave.com/XDhIVbNWAV0OogaNaRHhdEighHzCXfitDRWvzYQs73k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iYXJy/YW11c2ljLmNvbS5i/ci93cC1jb250ZW50/L3VwbG9hZHMvMjAy/My8wNy9EaWdpVGVj/aF9XaGFtbXlfNS1n/dWl0YXItcGVkYWxf/VG9wXzEyMDB4MTIw/MC5qcGc" alt="Digitech Whammy">
+        <p>Esse pedal o Dime usava para criar efeitos de pitch bend e como se tivesse duas guitarras tocando ao mesmo tempo porém harmonizando.</p>
+        <h4>MXR flanger/doubler</h4>
+        <img src="https://imgs.search.brave.com/Et8XrcpnmK9YSTFYBwyksX3VZ9kRQTXYZ4JGOBfvXYs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdHVk/aW9oaXJlLWNkbi0x/LnMzLmV1LXdlc3Qt/Mi5hbWF6b25hd3Mu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDE3LzA2LzE0MDc0/MjQ0L01YUjEyNi5q/cGc" alt="MXR flanger/doubler">
+        <p>Esse pedal ele utilizava para criar modulações e efeitos como se duas guitarras tivessem tocando a mesma coisa ao mesmo tempo, deixando o som mais cheio.</p>
+        <h4>Dunlop cry baby wah</h4>
+        <img src="https://imgs.search.brave.com/9Oulnv-5kZHCR_t6sB4dWPNuXh5fho3LkI-CvbFUF1A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cnVzc29tdXNpYy5j/b20vY2RuL3Nob3Av/cHJvZHVjdHMvZHVu/bG9wLWRpbWViYWct/Y3J5LWJhYnktZnJv/bS1oZWxsLXdhaF82/LmpwZz92PTE1NzEy/NTQ3Njcmd2lkdGg9/MjAwMA" alt="Dunlop cry baby wah">
+        <p>Esse ele utilizava para criar expressões na guitarra.</p>
+        <h4>MXR 6 band EQ</h4>
+        <img src="https://imgs.search.brave.com/fndJuEN61Ap5gti7bsdwRifxSPGX2xUR6bHF-94qeMA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZXF1aXBib2Fy/ZC5jb20vdXBsb2Fk/cy9pdGVtL2ltYWdl/LzM3NjQ1L214ci02/LWJhbmQtZ3JhcGhp/Yy1lcXVhbGl6ZXIt/bS53ZWJwP3Y9MTc5/MDIyODU1MQ" alt="MXR 6 band EQ">
+        <p>Ele usava esse pedal para fazer uma equalização mais específica dos graves, médios e agudos.</p>
+        <h4>BOSS NS-2</h4>
+        <img src="https://imgs.search.brave.com/gadvR6p20AbZmADH5NZewLc9LuSVBPgLO7s9eAlqujY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly94NW11/c2ljLnZ0ZXhhc3Nl/dHMuY29tL2FycXVp/dm9zL2lkcy8xOTg5/MjUtODAwLWF1dG8_/dj02Mzc3ODA0NTcw/MTc2NzAwMDAmd2lk/dGg9ODAwJmhlaWdo/dD1hdXRvJmFzcGVj/dD10cnVl">
+        <p>Esse pedal era utilizado para Tirar ruídos indesejados.</p>
+        <h4>ROLAND ap-2 phase</h4>
+        <img src="https://imgs.search.brave.com/vC8iduB87ZbmQD5s5tnGuYOqDFVgMLbIWKatsmGMRXM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zb3Vu/ZGdhcy5jb20vY2Ru/L3Nob3AvZmlsZXMv/Um9sYW5kLUFQLTIt/UGhhc2UtMi1QaGFz/ZXItNS1zY2FsZWQu/anBnP3Y9MTcwNzg0/NzczMiZ3aWR0aD0x/Njc3" alt="ROLAND ap-2 phase">
+        <p>Esse era usado para criar modulações de fase.</p>
+        <h4>MXR ZW-44 Zack Wylde overdrive</h4>
+        <img src="https://imgs.search.brave.com/WTuwbI7zm6z5POMEIMBwKKHnEWZ41sn-nygIKY9IJDU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZXF1aXBib2Fy/ZC5jb20vdXBsb2Fk/cy9pdGVtL2ltYWdl/LzE2NjY3L214ci16/dzQ0LXpha2std3ls/ZGUtb3ZlcmRyaXZl/LXhsLndlYnA_dj0x/Nzg1NzY5MjU0" alt="MXR ZW-44 Zack Wylde overdrive">
+        <p>Esse pedal, por fim, era usado para dar um boost na distorção do amplificador.</p>
     </section>
 </body>
 </html>
