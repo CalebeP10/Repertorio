@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dimebag Darrell Lance Abbott</title>
-</head>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 .inicio {
     display: flex;
@@ -13,7 +13,7 @@
     padding: 20px;
 }
 .imagem {
-    background-color: #1f1e1e;
+    background-color: #0b0d10;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -24,27 +24,31 @@
     border-radius: 10px;
 }
 .menu {
-    background-color: #1e1e1f;
-    padding: 10px;
     display: flex;
-    flex-direction: row;
-    gap: 15px;
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    background-color: #0b0d10;
+    border-bottom: 1px solid #293d59;
+    font-family: 'Teko', sans-serif;
+    font-size: 24px;
 }
 
 .menu a {
-    color: #4576ae;
+    color: #e5e7eb;
+    font-size: 25px;
     text-decoration: none;
-    font-size: 18px;
-    font-weight: bold;
+    transition: 0.3s;
+    border-bottom: 2px solid transparent;
+    font-family: 'Teko', sans-serif;
 }
 
 .menu a:hover {
-    color: #004574;
-    font-weight: bold;
-    transition: color 0.3s ease;
-    transform: font-scale 0.3s ease;
+    color: #438cff;
+    border-bottom-color: #438cff;
+    transform: scale(1.05);
+    font-size: 30px
 }
 a {
     color: #fff;
@@ -57,24 +61,120 @@ body {
     line-height: 1.6;
     margin: 0;
     padding: 0;
-    background-color: #333;
+    background-color: #151922;
 }
-h2, h3, h4 {
-    color: #0528b6;
+h2{
+    font-size: 42px;
+    border-left: 4px solid #438cff;
+    padding-left: 15px;
+    color: #438cff;
+}
+h3{
+    font-size: 32px;
+}
+h4{
+    font-size: 24px;
+}
+h3, h4{
+   color: #91c5ff
 }
 p{
-    color: #fff;
+    color: #e5e7eb;
 }
 h1 {
-    color: #003c95;
+    font-size: clamp(40px, 7vw, 80px);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 0;
+    color: #003c95
+}
+h1, h2, h3, h4{
+    font-family: 'Teko', sans-serif;
+    color: #438cff;
 }
 header {
-    background-color: #1f1e1e;
+    background-color: #0b0d10;
     color: #fff;
     padding: 20px;
     text-align: center;
 }
+.referencias {
+    background-color: #101010;
+    padding: 60px 8%;
+    text-align: center;
+    color: white;
+}
+.referencias h2 {
+    font-size: 36px;
+    text-transform: uppercase;
+    color: #0528b6;
+    letter-spacing: 2px;
+}
+
+.referencias p {
+    color: #bcbcbc;
+}
+
+.fontes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.fontes a {
+    background-color: #1c1c1c;
+    border: 1px solid #333;
+    border-top: 3px solid #003c95;
+    border-radius: 6px;
+    padding: 25px;
+    text-decoration: none;
+    text-align: left;
+    transition: 0.3s;
+}
+.fontes a:hover {
+    background-color: #2c2c2c;
+    border-top: 3px solid #003c95;
+}
+.grid-equipamentos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+.equipamento {
+    background-color: #151922;
+    border: 1px solid #293d59;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.equipamento img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.equipamento:hover {
+    transform: translateY(-6px);
+    border-color: #438cff;
+    box-shadow: 0 0 20px #438cff30;
+}
+footer {
+    background-color: #08090b;
+    border-top: 2px solid #438cff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer h2 {
+    border: none;
+    padding: 0;
+}
 </style>
+</head>
 <body>
     <header>
         <h1>"Dimebag" Darrell Lance Abbott</h1>
@@ -82,8 +182,10 @@ header {
             <a href="#Biografia">Biografia</a> |
             <a href="#Juventude">Juventude</a> |
             <a href="#Carreira">Carreira</a> |
-            <a href="#Discografia">Discografia</a>|
-            <a href="#equipamentos">Equipamentos</a>
+            <a href="#Discografia">Discografia</a> |
+            <a href="#equipamentos">Equipamentos</a> |
+            <a href="#curiosidades">Curiosidades</a> |
+            <a href="#legado">Legado</a> |
         </nav>
         <nav class="imagem"><img src="https://imgs.search.brave.com/edoLq3UvUe95kDpZrwnwWEZq36UHQejsTRF15pnBa1I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTg1/MDkyOTAxL3B0L2Zv/dG8vcGFudGVyYS1n/dWl0YXJpc3QtZGlt/ZWJhZy1kYXJyZWxs/LWxpdmUtYXQtY2Fz/dGxlLWRvbmluZ3Rv/bi1tb25zdGVycy1v/Zi1yb2NrLXVuaXRl/ZC1raW5nZG9tLTE5/OTQuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPXNVNUUwNGJq/MnctR05kdDZoTTN1/X2l3ZjByUTNsZHZS/Unh3NVVuNm4yNDA9"></nav>
     </header>
@@ -101,6 +203,8 @@ header {
 
         Dimebag destacou-se por seus riffs agressivos, solos complexos e técnicas inovadoras. Após o fim do Pantera, em 2003, fundou o Damageplan, que lançou o álbum New Found Power em 2004, mesmo ano de sua morte. Seu legado permanece influenciando gerações de guitarristas.</p>
         <hr>
+    </section>
+    <section>
         <h3 id="Discografia">Discografia</h3>
         <p>Ao longo de sua carreira, Dimebag Darrell participou de diversos projetos musicais, tanto como integrante de bandas quanto como guitarrista convidado. Algumas de suas gravações foram lançadas após sua morte.<br></p>
         <br>
@@ -162,62 +266,149 @@ header {
         - 2006: DimeVision Vol. 1: That's the Fun I Have.<br>
         - 2017: DimeVision Vol. 2: Roll with It or Get Rolled Over.<br></p>
         <hr>
+    </section>
+    <section class="secao-equipamentos">
+        
         <h2 id="equipamentos">Equipamentos</h2>
         <h3>Guitarras</h3>
         <p>O Dimebag teve diversas guitarras ao longo de sua vida, porém as mais conhecidas são as seguintes:<br></p>
-        <h4>1981 Dean ML "Dean from hell"</h4>
-        <img src="https://imgs.search.brave.com/HNr_-JC83RC3Uz5x0wWQd3aOM9opBwCCdIw7xvkD2Iw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODEtRGVhbi1N/TC1EZWFuLWZyb20t/SGVsbC5qcGc" alt="Dean from hell">
-        <h4>Washburn Dime 3 "The Great Southern Trendkillers"</h4>
-        <img src="https://imgs.search.brave.com/bP1YMtX59GR-FtAykCcPSjYxvipHVfrnnjdbPbCXTbA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLVRo/ZS1HcmVhdC1Tb3V0/aGVybi1UcmVuZGtp/bGxlcnMtMTg4eDMw/MC5qcGc" alt="Washburn Dime 3">
-        <h4>1980s Dean ML Standard (Sunburst)</h4>
-        <img src="https://imgs.search.brave.com/MJ__DJ_DS0K1CGHTc-_tlewVZ1PpUEdCRzUc6T4hrow/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LWZpcnN0LTE5ODBz/LURlYW4tTUwtU3Rh/bmRhcmQtU3VuYnVy/c3QuanBn" alt="Dean ML Standard Sunburst">
-        <h4>Washburn Dime 3 "Dime Slime"</h4>
-        <img src="https://imgs.search.brave.com/V2ClvfrBvlUDdXFcIHoo9AkE_D-JYJe0n3T-DXLeXVY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtMy1EaW1lLVNs/aW1lLTE4OHgzMDAu/anBn" alt="Washburn Dime 3 Dime Slime">
-        <h4>Washburn Dime 3 "Southern Cross"</h4>
-        <img src="https://imgs.search.brave.com/AoGe1w8wbLq4SMEpOuMqE6okYRqfV9pAGHqSlbg7mOs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtMy1Tb3V0aGVy/bi1Dcm9zcy5qcGc" alt="Washburn Dime 3 Southern Cross">
-        <h4>Washburn Dime 3 Prototype</h4>
-        <img src="https://imgs.search.brave.com/_i5K8sEmvp-BF-KqCSmHd09DWDmRpvVB6niibfBLGgg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFncy1Qcm90b3R5/cGUtV2FzaGJ1cm4t/Z3VpdGFyLmpwZw" alt="Washburn Dime 3 Prototype">
-        <h4>Washburn Dime 3 "Trendkill"</h4>
-        <img src="https://imgs.search.brave.com/WiQWUcOXWJqHP6q1DG1XyO94Z8Q0i1n8JPw52bI2axQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtRDMtVHJlbmRr/aWxsLUNhbW8uanBn" alt="Washburn Dime 3 Trendkill">
-        <h4>Washburn Dime 3 "Snakeskin"</h4>
-        <img src="https://imgs.search.brave.com/CdCef5CncwVVhEddyuef7gAK3Ev3bMiAaSn505kG4Ko/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LXNuYWtlLXNraW4t/V2FzaGJ1cm4tRGlt/ZS0zLWd1aXRhci0x/ODh4MzAwLmpwZw" alt="Washburn Dime 3 Snakeskin">
-        <h4>1979 Dean ML "Far Beyond Driven"</h4>
-        <img src="https://imgs.search.brave.com/gF96Yp39R75jqbF-T0ZsrPd_2KM7GIOOJKJv9rZ40MQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODBzLURlYW4t/TUwtRmFyLUJleW9u/ZC1Ecml2ZW4uanBn" alt="Dean ML Far Beyond Driven">
-        <h4>1980s Dean ML (White)</h4>
-        <img src="https://imgs.search.brave.com/QbX5XnqcYxEgw25tKZ8k0RwnAShYvMgESEuKNk3mebg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODBzLURlYW4t/TUwtV2hpdGUucG5n" alt="Dean ML White">
-        <h4>Dean Razorback</h4>
-        <img src="https://imgs.search.brave.com/0RQQPxOj-OB3fAoQ9u2IFBc4uh_Ed5yPgsB5U7u97H0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LURlYW4tUmF6ZXJi/YWNrLmpwZw" alt="Dean Razorback">
+        <div class="grid-equipamentos">
+            <div class="equipamento">
+                <h4>1981 Dean ML "Dean from hell"</h4>
+                <img src="https://imgs.search.brave.com/HNr_-JC83RC3Uz5x0wWQd3aOM9opBwCCdIw7xvkD2Iw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODEtRGVhbi1N/TC1EZWFuLWZyb20t/SGVsbC5qcGc" alt="Dean from hell">
+            </div>
+            <div class="equipamento">
+                <h4>Washburn Dime 3 "The Great Southern Trendkillers"</h4>
+                <img src="https://imgs.search.brave.com/bP1YMtX59GR-FtAykCcPSjYxvipHVfrnnjdbPbCXTbA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLVRo/ZS1HcmVhdC1Tb3V0/aGVybi1UcmVuZGtp/bGxlcnMtMTg4eDMw/MC5qcGc" alt="Washburn Dime 3">
+            </div>
+            <div class="equipamento">
+                <h4>1980s Dean ML Standard (Sunburst)</h4>
+                <img src="https://imgs.search.brave.com/MJ__DJ_DS0K1CGHTc-_tlewVZ1PpUEdCRzUc6T4hrow/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LWZpcnN0LTE5ODBz/LURlYW4tTUwtU3Rh/bmRhcmQtU3VuYnVy/c3QuanBn" alt="Dean ML Standard Sunburst">
+            </div>
+            <div class="equipamento">
+                <h4>Washburn Dime 3 "Dime Slime"</h4>
+                <img src="https://imgs.search.brave.com/V2ClvfrBvlUDdXFcIHoo9AkE_D-JYJe0n3T-DXLeXVY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtMy1EaW1lLVNs/aW1lLTE4OHgzMDAu/anBn" alt="Washburn Dime 3 Dime Slime">
+            </div>
+            <div class="equipamento">
+                <h4>Washburn Dime 3 "Southern Cross"</h4>
+                <img src="https://imgs.search.brave.com/AoGe1w8wbLq4SMEpOuMqE6okYRqfV9pAGHqSlbg7mOs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtMy1Tb3V0aGVy/bi1Dcm9zcy5qcGc" alt="Washburn Dime 3 Southern Cross">
+            </div>
+            <div class="equipamento">
+                <h4>Washburn Dime 3 Prototype</h4>
+                <img src="https://imgs.search.brave.com/_i5K8sEmvp-BF-KqCSmHd09DWDmRpvVB6niibfBLGgg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFncy1Qcm90b3R5/cGUtV2FzaGJ1cm4t/Z3VpdGFyLmpwZw" alt="Washburn Dime 3 Prototype">
+            </div>
+            <div class="equipamento">
+                <h4>Washburn Dime 3 "Trendkill"</h4>
+                <img src="https://imgs.search.brave.com/WiQWUcOXWJqHP6q1DG1XyO94Z8Q0i1n8JPw52bI2axQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LVdhc2hidXJuLURp/bWUtRDMtVHJlbmRr/aWxsLUNhbW8uanBn" alt="Washburn Dime 3 Trendkill">
+            </div>
+            <div class="equipamento">
+                <h4>Washburn Dime 3 "Snakeskin"</h4>
+                <img src="https://imgs.search.brave.com/CdCef5CncwVVhEddyuef7gAK3Ev3bMiAaSn505kG4Ko/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LXNuYWtlLXNraW4t/V2FzaGJ1cm4tRGlt/ZS0zLWd1aXRhci0x/ODh4MzAwLmpwZw" alt="Washburn Dime 3 Snakeskin">
+            </div>
+            <div class="equipamento">
+                <h4>1979 Dean ML "Far Beyond Driven"</h4>
+                <img src="https://imgs.search.brave.com/gF96Yp39R75jqbF-T0ZsrPd_2KM7GIOOJKJv9rZ40MQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODBzLURlYW4t/TUwtRmFyLUJleW9u/ZC1Ecml2ZW4uanBn" alt="Dean ML Far Beyond Driven">
+            </div>
+            <div class="equipamento">
+                <h4>1980s Dean ML (White)</h4>
+                <img src="https://imgs.search.brave.com/QbX5XnqcYxEgw25tKZ8k0RwnAShYvMgESEuKNk3mebg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LTE5ODBzLURlYW4t/TUwtV2hpdGUucG5n" alt="Dean ML White">
+            </div>
+            <div class="equipamento">
+                <h4>Dean Razorback</h4>
+                <img src="https://imgs.search.brave.com/0RQQPxOj-OB3fAoQ9u2IFBc4uh_Ed5yPgsB5U7u97H0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9EaW1l/YmFnLURhcnJlbGxz/LURlYW4tUmF6ZXJi/YWNrLmpwZw" alt="Dean Razorback">
+            </div>
+        </div>
         <h3>Amplificadores e gabinetes</h3>
         <p>O Dime usava cabeçotes high gain transitorizados da Randall e gabinetes 4x12 da Krank</p>
-        <h4>Randall RG100ES</h4>
-        <img src="https://imgs.search.brave.com/F08fuZKDXmV8NMaAzQiX94XHS6diB_TxNuNd6-m3dEw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMi9EaW1l/YmFnLURhcnJlbGxz/LVJhbmRhbGwtUkcx/MDBFUy5qcGc" alt="Randall RG100ES">
-        <h4>Randall Century 200</h4>
-        <img src="https://imgs.search.brave.com/c1d97cMoolBQlX-9uYpBejmoNwr62ifD1vy2CWkcjb8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ydmIt/aW1nLnJldmVyYi5j/b20vaS9zLS1SZEtl/cTl5ay0tL3F1YWxp/dHk9bWVkaXVtLWxv/dyxoZWlnaHQ9ODAw/LHdpZHRoPTgwMCxm/aXQ9Y29udGFpbi9m/NWhqZGFybGM3bWV4/ZHNiY3J5di5qcGc" alt="Randall Century 200">
-        <h4>Krank revolution 4x12</h4>
-        <img src="https://imgs.search.brave.com/aV-plxIdhKuw72EkIuqtRLEj4c61TvXQPB6aQQzVxg8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ydmIt/aW1nLnJldmVyYi5j/b20vaS9zLS1LYzRO/SU00VC0tL3F1YWxp/dHk9bWVkaXVtLWxv/dyxoZWlnaHQ9NDAw/LHdpZHRoPTQwMCxm/aXQ9Y292ZXIsZ3Jh/dml0eT1ib3R0b20v/djhvem05OHVqenNz/bTc4dmlxeXkuanBn" alt="Krank revolution 4x12">
+        <div class="grid-equipamentos">
+            <div class="equipamento">
+                <h4>Randall RG100ES</h4>
+                <img src="https://imgs.search.brave.com/F08fuZKDXmV8NMaAzQiX94XHS6diB_TxNuNd6-m3dEw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3JvdW5kZ3VpdGFy/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMi9EaW1l/YmFnLURhcnJlbGxz/LVJhbmRhbGwtUkcx/MDBFUy5qcGc" alt="Randall RG100ES">
+            </div>
+            <div class="equipamento">
+                <h4>Randall Century 200</h4>
+                <img src="https://imgs.search.brave.com/c1d97cMoolBQlX-9uYpBejmoNwr62ifD1vy2CWkcjb8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ydmIt/aW1nLnJldmVyYi5j/b20vaS9zLS1SZEtl/cTl5ay0tL3F1YWxp/dHk9bWVkaXVtLWxv/dyxoZWlnaHQ9ODAw/LHdpZHRoPTgwMCxm/aXQ9Y29udGFpbi9m/NWhqZGFybGM3bWV4/ZHNiY3J5di5qcGc" alt="Randall Century 200">
+            </div>
+            <div class="equipamento">
+                <h4>Krank revolution 4x12</h4>
+                <img src="https://imgs.search.brave.com/aV-plxIdhKuw72EkIuqtRLEj4c61TvXQPB6aQQzVxg8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ydmIt/aW1nLnJldmVyYi5j/b20vaS9zLS1LYzRO/SU00VC0tL3F1YWxp/dHk9bWVkaXVtLWxv/dyxoZWlnaHQ9NDAw/LHdpZHRoPTQwMCxm/aXQ9Y292ZXIsZ3Jh/dml0eT1ib3R0b20v/djhvem05OHVqenNz/bTc4dmlxeXkuanBn" alt="Krank revolution 4x12">
+            </div>
+        </div>
         <h3>Pedais</h3>
         <p>O Dime não utilizava muitos pedais, preferindo um setup mais simples, porém os que ele utilizava eram os seguintes:</p>
-        <h4>Digitech Whammy</h4>
-        <img src="https://imgs.search.brave.com/XDhIVbNWAV0OogaNaRHhdEighHzCXfitDRWvzYQs73k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iYXJy/YW11c2ljLmNvbS5i/ci93cC1jb250ZW50/L3VwbG9hZHMvMjAy/My8wNy9EaWdpVGVj/aF9XaGFtbXlfNS1n/dWl0YXItcGVkYWxf/VG9wXzEyMDB4MTIw/MC5qcGc" alt="Digitech Whammy">
-        <p>Esse pedal o Dime usava para criar efeitos de pitch bend e como se tivesse duas guitarras tocando ao mesmo tempo porém harmonizando.</p>
-        <h4>MXR flanger/doubler</h4>
-        <img src="https://imgs.search.brave.com/Et8XrcpnmK9YSTFYBwyksX3VZ9kRQTXYZ4JGOBfvXYs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdHVk/aW9oaXJlLWNkbi0x/LnMzLmV1LXdlc3Qt/Mi5hbWF6b25hd3Mu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDE3LzA2LzE0MDc0/MjQ0L01YUjEyNi5q/cGc" alt="MXR flanger/doubler">
-        <p>Esse pedal ele utilizava para criar modulações e efeitos como se duas guitarras tivessem tocando a mesma coisa ao mesmo tempo, deixando o som mais cheio.</p>
-        <h4>Dunlop cry baby wah</h4>
-        <img src="https://imgs.search.brave.com/9Oulnv-5kZHCR_t6sB4dWPNuXh5fho3LkI-CvbFUF1A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cnVzc29tdXNpYy5j/b20vY2RuL3Nob3Av/cHJvZHVjdHMvZHVu/bG9wLWRpbWViYWct/Y3J5LWJhYnktZnJv/bS1oZWxsLXdhaF82/LmpwZz92PTE1NzEy/NTQ3Njcmd2lkdGg9/MjAwMA" alt="Dunlop cry baby wah">
-        <p>Esse ele utilizava para criar expressões na guitarra.</p>
-        <h4>MXR 6 band EQ</h4>
-        <img src="https://imgs.search.brave.com/fndJuEN61Ap5gti7bsdwRifxSPGX2xUR6bHF-94qeMA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZXF1aXBib2Fy/ZC5jb20vdXBsb2Fk/cy9pdGVtL2ltYWdl/LzM3NjQ1L214ci02/LWJhbmQtZ3JhcGhp/Yy1lcXVhbGl6ZXIt/bS53ZWJwP3Y9MTc5/MDIyODU1MQ" alt="MXR 6 band EQ">
-        <p>Ele usava esse pedal para fazer uma equalização mais específica dos graves, médios e agudos.</p>
-        <h4>BOSS NS-2</h4>
-        <img src="https://imgs.search.brave.com/gadvR6p20AbZmADH5NZewLc9LuSVBPgLO7s9eAlqujY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly94NW11/c2ljLnZ0ZXhhc3Nl/dHMuY29tL2FycXVp/dm9zL2lkcy8xOTg5/MjUtODAwLWF1dG8_/dj02Mzc3ODA0NTcw/MTc2NzAwMDAmd2lk/dGg9ODAwJmhlaWdo/dD1hdXRvJmFzcGVj/dD10cnVl">
-        <p>Esse pedal era utilizado para Tirar ruídos indesejados.</p>
-        <h4>ROLAND ap-2 phase</h4>
-        <img src="https://imgs.search.brave.com/vC8iduB87ZbmQD5s5tnGuYOqDFVgMLbIWKatsmGMRXM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zb3Vu/ZGdhcy5jb20vY2Ru/L3Nob3AvZmlsZXMv/Um9sYW5kLUFQLTIt/UGhhc2UtMi1QaGFz/ZXItNS1zY2FsZWQu/anBnP3Y9MTcwNzg0/NzczMiZ3aWR0aD0x/Njc3" alt="ROLAND ap-2 phase">
-        <p>Esse era usado para criar modulações de fase.</p>
-        <h4>MXR ZW-44 Zack Wylde overdrive</h4>
-        <img src="https://imgs.search.brave.com/WTuwbI7zm6z5POMEIMBwKKHnEWZ41sn-nygIKY9IJDU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZXF1aXBib2Fy/ZC5jb20vdXBsb2Fk/cy9pdGVtL2ltYWdl/LzE2NjY3L214ci16/dzQ0LXpha2std3ls/ZGUtb3ZlcmRyaXZl/LXhsLndlYnA_dj0x/Nzg1NzY5MjU0" alt="MXR ZW-44 Zack Wylde overdrive">
-        <p>Esse pedal, por fim, era usado para dar um boost na distorção do amplificador.</p>
+        <div class="grid-equipamentos">
+            <div class="equipamento">
+                <h4>Digitech Whammy</h4>
+                <img src="https://imgs.search.brave.com/XDhIVbNWAV0OogaNaRHhdEighHzCXfitDRWvzYQs73k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iYXJy/YW11c2ljLmNvbS5i/ci93cC1jb250ZW50/L3VwbG9hZHMvMjAy/My8wNy9EaWdpVGVj/aF9XaGFtbXlfNS1n/dWl0YXItcGVkYWxf/VG9wXzEyMDB4MTIw/MC5qcGc" alt="Digitech Whammy">
+            <p>Esse pedal o Dime usava para criar efeitos de pitch bend e como se tivesse duas guitarras tocando ao mesmo tempo porém harmonizando.</p>
+            </div>
+            <div class="equipamento">
+                <h4>MXR flanger/doubler</h4>
+                <img src="https://imgs.search.brave.com/Et8XrcpnmK9YSTFYBwyksX3VZ9kRQTXYZ4JGOBfvXYs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdHVk/aW9oaXJlLWNkbi0x/LnMzLmV1LXdlc3Qt/Mi5hbWF6b25hd3Mu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDE3LzA2LzE0MDc0/MjQ0L01YUjEyNi5q/cGc" alt="MXR flanger/doubler">
+                <p>Esse pedal ele utilizava para criar modulações e efeitos como se duas guitarras tivessem tocando a mesma coisa ao mesmo tempo, deixando o som mais cheio.</p>
+            </div>
+            <div class="equipamento">
+                <h4>Dunlop cry baby wah</h4>
+                <img src="https://imgs.search.brave.com/9Oulnv-5kZHCR_t6sB4dWPNuXh5fho3LkI-CvbFUF1A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cnVzc29tdXNpYy5j/b20vY2RuL3Nob3Av/cHJvZHVjdHMvZHVu/bG9wLWRpbWViYWct/Y3J5LWJhYnktZnJv/bS1oZWxsLXdhaF82/LmpwZz92PTE1NzEy/NTQ3Njcmd2lkdGg9/MjAwMA" alt="Dunlop cry baby wah">
+                <p>Esse ele utilizava para criar expressões na guitarra.</p>
+            </div>
+            <div class="equipamento">
+                <h4>MXR 6 band EQ</h4>
+                <img src="https://imgs.search.brave.com/fndJuEN61Ap5gti7bsdwRifxSPGX2xUR6bHF-94qeMA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZXF1aXBib2Fy/ZC5jb20vdXBsb2Fk/cy9pdGVtL2ltYWdl/LzM3NjQ1L214ci02/LWJhbmQtZ3JhcGhp/Yy1lcXVhbGl6ZXIt/bS53ZWJwP3Y9MTc5/MDIyODU1MQ" alt="MXR 6 band EQ">
+                <p>Ele usava esse pedal para fazer uma equalização mais específica dos graves, médios e agudos.</p>
+            </div>
+            <div class="equipamento">
+                <h4>BOSS NS-2</h4>
+                <img src="https://imgs.search.brave.com/gadvR6p20AbZmADH5NZewLc9LuSVBPgLO7s9eAlqujY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly94NW11/c2ljLnZ0ZXhhc3Nl/dHMuY29tL2FycXVp/dm9zL2lkcy8xOTg5/MjUtODAwLWF1dG8_/dj02Mzc3ODA0NTcw/MTc2NzAwMDAmd2lk/dGg9ODAwJmhlaWdo/dD1hdXRvJmFzcGVj/dD10cnVl">
+                <p>Esse pedal era utilizado para Tirar ruídos indesejados.</p>
+            </div>
+            <div class="equipamento">
+                <h4>ROLAND ap-2 phase</h4>
+                <img src="https://imgs.search.brave.com/vC8iduB87ZbmQD5s5tnGuYOqDFVgMLbIWKatsmGMRXM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zb3Vu/ZGdhcy5jb20vY2Ru/L3Nob3AvZmlsZXMv/Um9sYW5kLUFQLTIt/UGhhc2UtMi1QaGFz/ZXItNS1zY2FsZWQu/anBnP3Y9MTcwNzg0/NzczMiZ3aWR0aD0x/Njc3" alt="ROLAND ap-2 phase">
+                <p>Esse era usado para criar modulações de fase.</p>
+            </div>
+            <div class="equipamento">
+                <h4>MXR ZW-44 Zack Wylde overdrive</h4>
+                <img src="https://imgs.search.brave.com/WTuwbI7zm6z5POMEIMBwKKHnEWZ41sn-nygIKY9IJDU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZXF1aXBib2Fy/ZC5jb20vdXBsb2Fk/cy9pdGVtL2ltYWdl/LzE2NjY3L214ci16/dzQ0LXpha2std3ls/ZGUtb3ZlcmRyaXZl/LXhsLndlYnA_dj0x/Nzg1NzY5MjU0" alt="MXR ZW-44 Zack Wylde overdrive">
+                <p>Esse pedal, por fim, era usado para dar um boost na distorção do amplificador.</p>
+            </div>
+        </div>
+        <h2 id="curiosidades">Curiosidades</h2>
+        <p>Antes de adotar o nome Dimebag Darrell, utilizava o nome artístico Diamond Darrell. Também participou de competições de guitarra na juventude.<br>
+        Seu captador da ponte ele adquiriu de um amigo, trocando o captador por um beck de maconha.<br>
+        Em seu túmulo está a guitarra originial Bumblebee, do Eddie Van Halen.</p>
+        <h2 id="legado">Legado, influência e homenagens</h2>
+        <p>Dimebag Darrel foi alguém muito importante para o metal mundial, seu trabalho ajudou a definir o som do groove metal. Ele até hoje é lembrado por muitos por sua dedicação ao instrumento, sua personalidade única, seu jeito de tocar e por muitas outras coisas, assim inspirando muitos músicos ao redor do mundo(incluindo à mim, autor desse site). A retomada do Pantera em 2022 homenageia ele e seu irmão. Dencanse em paz, Dimebag.</p>
     </section>
+    <section>
+        <h2 id="galeria">Galeria</h2>
+        <img src="https://imgs.search.brave.com/e416_6F_gbxFVB2vJIgv68fo7R1cDm_CGt7BKqZvTIU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/d2hhdC1hcmUteW91/ci1mYXZvcml0ZS1w/aG90b3Mtb2YtZGlt/ZWJhZy1kYXJyZWxs/LXYwLXQwM2xucXJv/aGJ3ZzEuanBlZz93/aWR0aD03MjAmZm9y/bWF0PXBqcGcmYXV0/bz13ZWJwJnM9ODQ0/MjEyZGUzYWZjNmZh/NTc5YWE2YzkyNjAz/MzcxNDIxODFhOTU3/Nw" alt="Dimebag Darrell">
+        <img src="https://imgs.search.brave.com/dLn-I_qM810ytBi5cQqNp2dPxcHVoCN-Zl_a30Rsd1o/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTEy/ODM2MzY1OC9waG90/by9wb3J0cmFpdC1v/Zi1hbWVyaWNhbi1y/b2NrLWdyb3VwLXBh/bnRlcmEtYmFja3N0/YWdlLWF0LXRoZS1h/cmFnb24tYmFsbHJv/b20tY2hpY2Fnby1p/bGxpbm9pcy5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9UGg5/SE5jdTdyVC1BVzVB/Z2ZMaGdKdGxHUm5Z/azVEd1dRQnAxem5p/TW1zOD0" alt="pantera">
+        <img src="https://imgs.search.brave.com/jhAyrLE_AgIMYPQ8efrhZ1SKXRD8XYSLYK8Zbl92mOg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzZhL2Zk/LzA5LzZhZmQwOTYy/MTUzNzc0MzFjZWU1/NzZhMjYwMjhkYjJl/LmpwZw" alt="dime jovem">
+        <img src="https://imgs.search.brave.com/pWYOvKVdBwy0keFZurVuv8wFnBt2cXs0eHWfTKKYiMY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTFVWjI0Tm1SQkwu/anBn" alt="capa de revista que o dime participou">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/C2kuuzG6mvU?si=1VbeSp-pVL-lbHvV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/aDACorIaxNw?si=4FMfIOs3BHgcxIf5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+    <section>
+        <h2 id="referencias">Referências</h2>
+        <div class="fontes">
+            <a href="https://pantera.com" target="_blank">Site oficial do Pantera</a>
+            <a href="https://en.wikipedia.org/wiki/Dimebag_Darrell" target="_blank">Dimebag Darrell - Wikipedia</a>
+            <a href="https://en.wikipedia.org/wiki/Dimebag_Darrell_performances" target="_blank">Dimebag Darrell - Performances - Wikipedia</a>
+            <a href="https://www.groundguitar.com/dimebag-darrell-gear/" target="_blank">Dimebag Darrell - Equipamentos - Ground Guitar</a>
+            <p>As imagens utilizadas neste site são de diversos autores e fontes.</p>
+        </div>
+    </section>
+    <footer>
+    <h2>Dimebag Darrell Archive</h2>
+    <p>1966 — 2004</p>
+    <p><em>Getcha Pull!</em></p>
+
+    <hr>
+
+    <p>Desenvolvido por Calebe Pinheiro</p>
+    <p>Projeto educacional e homenagem ao legado
+       de Dimebag Darrell.</p>
+</footer>
 </body>
 </html>
